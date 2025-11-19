@@ -1,0 +1,691 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 100%);
+    color: #111;
+}a
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #222;
+    color: #fff;
+    padding: 10px 40px;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+header nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.phone-btn {
+    background: #00aaff;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    background: #f8f9fa;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+.hero-text button {
+    background: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-img img {
+    width: 690px;
+    height: 469px;
+    margin-left: 200px;
+
+}
+
+/* About */
+.about {
+    padding: 60px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/* .videos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.video-card {
+    width: 360px; */
+/* } */
+
+/* CTA */
+.cta {
+    background: #00aaff;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Contact */
+.contact {
+    padding: 60px;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact button {
+    background: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .socials img {
+    width: 25px;
+    margin: 0 8px;
+}
+.main p{
+    font-size: 48px;
+    line-height: 1.6;
+
+}
+.button_header{
+    background-color: #00AEEF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;    
+}
+.img-main2{
+    width: 500px;
+height: 300px;
+margin-left: 900px;
+}
+.p-main2{
+    font-size: 24px;
+   text-align: center;
+   margin-right: 700px;
+   bottom: 120px;
+   
+}
+.button_header:hover{
+    background-color: orange;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0px 0px 0px black;
+    transition: 0.8s;
+    color: #000;
+
+}
+nav a:hover{
+    color: orange;
+    font-size: 18px;
+    transition: 0.8s;
+}
+.tel:hover{
+    color: orange;
+    font-size: 18px;
+    transition: 0.8s;
+}
+.phone-btn:hover{
+    background-color: orange;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0px 0px 0px black;
+    transition: 0.8s;
+
+}
+.span-m{
+    color: black;
+    font-size: 20px;
+    transition: 0.8s;
+}
+.span-m:hover{
+    color: orange;
+    font-size: 22px;
+    transition: 0.8s;
+    cursor: pointer;
+}
+
+.hero-img3 {
+    width: 600px;        /* container kengligi */
+    height: 400px;       /* container balandligi */
+    margin: 0 auto;      /* container markazda */
+    position: relative;   /* rasmni absolute ishlatish uchun */
+    overflow: hidden;    /* rasm containerdan chiqmasin */
+    background: #e0f7ff; /* faqat vizual */
+}
+
+.hero-img3 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    position: relative; /* absolute olib tashlandi */
+}
+
+
+
+/* --------------------------
+   Global Body
+--------------------------- */
+body {
+    max-width: 1200px; /* sig‘adi → ekran toraysa siqiladi */
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+
+/* --------------------------
+   Header
+--------------------------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: #fff;
+    padding: 0 20px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #ccc;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+header .tel .phone-btn {
+    background-color: #0099ff;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+header .tel .phone-btn:hover{
+    background-color: orange;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0px 0px 0px black;
+    transition: 0.8s;
+    color: #000;
+
+}
+.biz:hover{
+    color: orange;
+    font-size: 37px;
+    transition: 0.8s;
+    cursor: pointer;
+}
+
+
+/* --------------------------
+   Hero Section
+--------------------------- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+    background-color: #e0f7ff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.button_header {
+    background-color: #0099ff;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-img img {
+    width: 500px;
+    height: auto;
+}
+
+/* --------------------------
+   About Section
+--------------------------- */
+.about {
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.ii img {
+    margin-top: 20px;
+    width: 150px;
+}
+
+/* --------------------------
+   Call to Action
+--------------------------- */
+.cta {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #0099ff;
+    color: #fff;
+}
+
+.cta h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    font-size: 16px;
+}
+
+/* --------------------------
+   Contact Form
+--------------------------- */
+form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #0099ff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#success {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    display: none;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* --------------------------
+   Footer
+--------------------------- */
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+footer .socials a img {
+    width: 40px;
+    margin: 0 10px;
+}
+.p-foot{
+    font-size: 16px;
+    color: #555;
+    cursor: pointer;
+}
+.ai-main{
+    bottom: 1300px;
+}
+.button-y:hover{
+    background-color: orange;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0px 0px 0px black;
+    transition: 0.8s;
+    color: #000;
+}
+.cta:hover{
+    background-color: orange;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0px 0px 0px black;
+    transition: 0.8s;
+    color: #000;
+}
+.davinci{
+    margin-bottom: 50px;
+    margin-left: -690px;
+    margin-top: 120px;
+
+}
+.ai-main{
+    margin-left: 440px;
+    margin-top: -330px;
+}
+.oylik{
+    margin-right: 700px;
+    margin-top: 90px;
+    font-size: 27px;
+
+}
+.oylik:hover{
+    color: orange;
+    font-size: 28px;
+    transition: 0.8s;
+    cursor: pointer;
+}
+.yutu{
+   margin-left: 460px;
+    font-size: 28px;
+    margin-bottom: -259px;
+    margin-top: 20px;
+}
+.yutu:hover{
+    color: orange;
+    font-size: 30px;
+    transition: 0.8s;
+    cursor: pointer;
+}
+.img-blog{
+    margin-left: -660px;
+}
+.blogtest{
+    margin-left: 510px;
+    margin-top: -290px;
+    font-size: 30px;
+    
+}
+.blogtest:hover{
+    color: orange;
+    font-size: 31px;
+    transition: 0.8s;
+    cursor: pointer;
+}
+/* --------------------------
+   Responsive: Mobile, Tablet, Laptop
+   Mobile-first approach: override as screen grows
+--------------------------- */
+
+/* Mobile - phones (<= 600px) */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 20px;
+    }
+
+    .hero-img img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        max-width: 100%;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 1.8rem;
+    }
+
+    /* About section: stack and full width images */
+    .davinci,
+    .ai-main,
+    .img-blog {
+        margin: 0 !important;
+        width: 100%;
+        text-align: center;
+    }
+
+    .davinci img,
+    .ai-main img,
+    .img-blog img,
+    .hero-img3 img,
+    .img-main2 {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .yutu,
+    .oylik,
+    .blogtest {
+        margin: 20px 0 !important;
+        font-size: 18px !important;
+        text-align: center;
+    }
+
+    .p-main2 {
+        font-size: 18px;
+        text-align: center;
+        margin: 0;
+        bottom: auto;
+    }
+
+    /* make forms full width on small screens */
+    form, .contact form {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px;
+        margin: 0 auto 20px;
+    }
+
+    .main p {
+        font-size: 22px;
+    }
+}
+
+/* Tablet - small laptops and tablets (601px - 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+    header {
+        flex-direction: row;
+        height: auto;
+        padding: 12px 20px;
+    }
+
+    header nav {
+        display: flex;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 30px;
+    }
+
+    .hero-text {
+        max-width: 55%;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-img img {
+        width: 420px;
+        height: auto;
+        margin-left: 40px;
+    }
+
+    .img-main2 {
+        width: 420px;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .p-main2 {
+        font-size: 20px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .yutu, .oylik, .blogtest {
+        margin: 20px;
+        font-size: 22px;
+        text-align: left;
+    }
+}
+
+/* Laptop / Desktop tweaks (>= 1025px) */
+@media (min-width: 1025px) {
+    /* restore larger layouts but make sure extreme margins are removed */
+    .davinci, .ai-main, .img-blog {
+        margin: 0;
+    }
+
+    .img-main2 {
+        width: 500px;
+        height: 300px;
+        margin-left: 0;
+    }
+
+    .p-main2 {
+        font-size: 24px;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .yutu, .oylik, .blogtest {
+        margin: initial;
+    }
+}
+
